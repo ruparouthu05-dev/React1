@@ -13,7 +13,7 @@ function Products(){
     },[])
     return(
         <div className="products">
-        {data.length>0?<>{data.map(e=><img key = {index}  style = {{width:"250px"}} src = {e.image}/>)}</>:<Loading/>}
+        {data.length>0?<>{data.map(e=><img style = {{width:"250px"}} src = {e.image}/>)}</>:<Loading/>}
         </div>
     )
 }
